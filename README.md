@@ -57,7 +57,7 @@ docs/decisions/         decision records
 
 ## Authors
 
-Shrini and Isita.
+Isita Chatterjee & Shriniketan Rao
 
 ## License
 
